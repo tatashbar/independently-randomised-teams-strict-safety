@@ -1,0 +1,11 @@
+all rows are distributions; success = 1/2 + eta*g(p,q) exactly on random products
+Phi_1: s1+=1 s1-=0, s2+=1 s2-=1, s3+=1 s3-=1, s4+=1 s4-=1
+Phi_2: s1+=1 s1-=0, s2+=0 s2-=0, s3+=0 s3-=0, s4+=0 s4-=0
+Phi_3: s1+=1 s1-=0, s2+=1 s2-=0, s3+=1 s3-=1, s4+=1 s4-=1
+Phi_4: s1+=1 s1-=0, s2+=1 s2-=0, s3+=0 s3-=1, s4+=0 s4-=0
+Phi_5: s1+=1 s1-=0, s2+=1 s2-=0, s3+=0 s3-=1, s4+=1 s4-=0
+Phi_6: s1+=1 s1-=0, s2+=1 s2-=0, s3+=0 s3-=1, s4+=1 s4-=0
+Phi_7: s1+=1 s1-=0, s2+=1 s2-=0, s3+=0 s3-=1, s4+=1 s4-=0
+Phi_8: s1+=1 s1-=0, s2+=1 s2-=0, s3+=0 s3-=1, s4+=1 s4-=0
+final answer s_n^+ |= Phi_2n : True expected True
+PASS clock_check

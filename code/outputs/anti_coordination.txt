@@ -1,0 +1,4 @@
+PASS anti-coordination: mixed product guarantees exactly 1/6 against every opponent
+PASS anti-coordination: F_+(1/6) = 1/6 on 181 x 181 grid products
+PASS anti-coordination: locally optimal grid products are XY, YX and (1/2, 1/2) only
+PASS anti-coordination: XY and YX guarantee 0; shared randomness guarantees 1/2

@@ -1,0 +1,148 @@
+{
+  "title": "Quantitative Verification of Independently Randomised Teams: A Nested Fixed-Point Test for Strict Safety Thresholds without Shared Randomness",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-13",
+  "creators": [
+    {
+      "name": "Atashbar, Tohid",
+      "orcid": "0009-0006-9907-2777"
+    }
+  ],
+  "description": "<p>We study finite concurrent stochastic games in which a team of players randomises independently, so that the team's joint action at each step follows a product distribution, against an opponent, and in which strategies depend on the sequence of states only. Brice, Henzinger, Montaseri, Shafiee and Thejaswini (CAV 2026) asked whether such a team can guarantee, with probability greater than a given threshold, that a set of states is never reached. This is the threshold part of their Problem 4; its limit-sure part was settled by the same authors. We settle the threshold part. Below the team's uniform safety value the answer is yes and above it no. At the value it is yes exactly outside a set W_- given by a nested greatest and least fixed point of a predecessor operator whose replies must keep the value, must leave the current set with probability exactly zero, and must make progress bounded below uniformly over all locally optimal products. When the answer at the value is yes, no team policy with finite public memory witnesses it. For one player against one opponent, in a model where past actions are observed, the question at the value was characterised by Asadi, Brice and Henzinger (2026); here histories record states only, and we do not claim that our set coincides with theirs for a team of one. For reachability we characterise the states at which the team can attain its max-min value exactly; for one player this is a theorem of Bordais, Bouyer and Le Roux (2022), and, as there, attainment needs no memory when it is possible. On explicit rational arenas the strict safety threshold problem is complete for the existential theory of the reals, already with two team members, one live state and a fixed threshold equal to the safety value, and model checking the full quantitative logic IRATL is complete for polynomial time with an oracle for that theory. We do not address the exact complexity of the strict reachability threshold problem.</p><p><strong>Status.</strong> Version v1.0. Not yet peer reviewed. Lemmas 1, 3, 4, 5 and 10, Theorems 6, 11, 13 and 17, Proposition 7, Corollaries 8 and 15, Lemmas 14 and 16, Examples 18 to 20 and the game after Example 18 are proved in the text; the proofs contain no computer-assisted step. Quoted and not proved: the small-parameter lemma (Lemma 12) of Buergisser and Cucker (2009) and Schaefer and Stefankovic (2017), on which the upper bounds rest; the completeness of ETR-INV (Abrahamsen, Adamaszek and Miltzow), on which the lower bounds rest; standard facts on finite Markov decision processes and on circuits; the qualitative procedures of Brice et al. Earlier work: the model, the logic and Problem 4 are due to Brice, Henzinger, Montaseri, Shafiee and Thejaswini (CAV 2026); the limit-sure part and qualitative IRATL to the same authors (arXiv:2610.13569); the one-player case of strict guarantees at the value, in a model where past actions are observed, to Asadi, Brice and Henzinger (arXiv:2611.39856); the one-player case of exact reachability attainment to Bordais, Bouyer and Le Roux (CSL 2022, Theorem 28); the one-shot hardness core to Hansen (2019) and to Brice, Henzinger and Thejaswini (Dicey Games). The first version was checked in three separate AI-assisted proof checks, one check of the programs and one check of earlier work; none found a false statement; the text now defines the model and the tests precisely, writes out the proofs that were outlined, proves the completeness of the sequential problem behind the last theorem, and adds the credits. The programs and their saved outputs are at https://github.com/tatashbar/independently-randomised-teams-strict-safety, in the folder code/, whose README gives the command of each program and what it checks. After the release text was written, three further AI-assisted readings checked it part by part, and their corrections are included; no statement of a theorem changed, Corollary 8 was strengthened from single points to finite sets, and the game after Example 18 was added.</p><p><strong>Limits.</strong> Finite explicit arenas with rational transitions and histories of states only. The exact complexity of the strict reachability threshold problem is not addressed, and we do not claim that W_- for a team of one coincides with the set of Asadi, Brice and Henzinger, which is defined in a model where past actions are observed. The programs check examples and finite instances only. The checks share the limits of AI-assisted checking.</p><p><strong>How this work was carried out.</strong> The modeling work in this paper was carried out by the author with the use of two AI systems, Astra 6.2 (OpenAI) and Claude Fable 5.2 (Anthropic), inside his own AI modeling tool, Economic Modeling Studio (\"The Studio\"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the rank tests, the complexity results, the examples and the first version of the text and programs were obtained mainly with Astra 6.2; Claude Fable 5.2 carried out the independent checks of the proofs, reran the programs, searched for earlier work and made the corrections that came out of the checks (precise definitions, written-out proofs, credits to earlier work, corrected citations). The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable 5.2, which checked the arguments in separate readings and corrected them where needed. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.</p><p>The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.</p><p>Licence: text and saved outputs CC BY 4.0; programs MIT.</p>",
+  "keywords": [
+    "concurrent stochastic games",
+    "teams without shared randomness",
+    "independent randomisation",
+    "safety objectives",
+    "strict thresholds",
+    "alternating-time temporal logic",
+    "existential theory of the reals"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1007/978-3-032-32519-8_12",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4230/LIPIcs.CSL.2022.7",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.tcs.2007.07.008",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/SFCS.1998.743507",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3486220",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s10208-007-9006-9",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/3-540-45061-0_80",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jcss.2003.07.009",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/2699431",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00224-018-9887-9",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/3-540-45315-6_21",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-94-010-0189-2_11",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/S0747-7171(10)80004-5",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00224-015-9662-0",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1006/game.1997.0527",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2603.07094",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2610.13569",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2611.39856",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2601.18303",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2110.14724",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1704.06969",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2112.04343",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2407.18006",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1201.2834",
+      "relation": "cites",
+      "scheme": "arxiv"
+    }
+  ],
+  "access_right": "open",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "version": "v1.0"
+}

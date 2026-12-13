@@ -1,0 +1,19 @@
+feasible ETR-INV point gives g_b(p,p) <= 0 for all 18 inequalities
+z3 bilinear system feas: sat (expected sat)
+z3 bilinear system infeas: unsat (expected unsat)
+z3 bilinear system infeas2: unsat (expected unsat)
+feas: all rows are distributions; drift identities exact (eta = 1/175, 20 replies, 5x4 team actions)
+infeas: all rows are distributions; drift identities exact (eta = 1/60, 20 replies, 5x4 team actions)
+infeas2: all rows are distributions; drift identities exact (eta = 1/75, 16 replies, 4x3 team actions)
+always quiet, 40 steps, terminal 0: opponent value = 2/5
+feasible features, y_n=2^-(n+2), N=1: actual value 0.300000000000 < c, with terminal c: 2/5
+feasible features, y_n=2^-(n+2), N=2: actual value 0.362500000000 < c, with terminal c: 2/5
+feasible features, y_n=2^-(n+2), N=5: actual value 0.396274948120 < c, with terminal c: 2/5
+feasible features, y_n=2^-(n+2), N=10: actual value 0.399887081915 < c, with terminal c: 2/5
+feasible features, y_n=2^-(n+2), N=20: actual value 0.399999889836 < c, with terminal c: 2/5
+feasible features, y_n=2^-(n+2), N=40: actual value 0.400000000000 < c, with terminal c: 2/5
+infeas: 20 random team schedules with a positive y_n: opponent exceeds c in 40 steps; smallest excess 3.832e-03
+infeas2: 20 random team schedules with a positive y_n: opponent exceeds c in 40 steps; smallest excess 4.459e-03
+shared-randomness (joint law) relaxation of infeas: unsat
+shared-randomness (joint law) relaxation of infeas2: sat
+PASS gate_check

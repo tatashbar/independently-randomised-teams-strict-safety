@@ -1,0 +1,3 @@
+pinched W=[1, 2], ranks={1: 0, 2: 0}
+control W=[0, 1, 2], ranks={1: 0, 2: 0, 0: 1}
+PASS: exact rank facts for both analytic demos, SMT-LIB generator smoke tests

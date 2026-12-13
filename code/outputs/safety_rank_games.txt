@@ -1,0 +1,120 @@
+======================================================================
+Example 18
+  supersolution check at s: min over grid of max_b P m = 2/5 <= m = 2/5
+  supersolution check at good: min over grid of max_b P m = 0 <= m = 0
+  float value iteration (grid, 400 steps): {'s': 0.39904, 'bad': 1.0, 'good': 0.0}
+  |X_-(s) on grid| = 7921
+    ('nu-mu', ['bad', 'good', 's'], ['bad', 'good'], 's', False, 8.271806125530277e-25)
+  D = ['bad', 'good']
+  W_- (text order nu Y . mu U) = ['bad', 'good']
+  other order (mu U . nu Y)    = ['bad', 'good']
+  equality: strict safety possible (theorem) at ['s']
+======================================================================
+Example 18, state f (B exits 2/5 at every tuple)
+  supersolution check at s: min over grid of max_b P m = 2/5 <= m = 2/5
+  supersolution check at good: min over grid of max_b P m = 0 <= m = 0
+  float value iteration (grid, 400 steps): {'s': 0.4, 'bad': 1.0, 'good': 0.0}
+  |X_-(s) on grid| = 7921
+    ('nu-mu', ['bad', 'good', 's'], ['bad', 'good'], 's', True, 1.0)
+  D = ['bad', 'good']
+  W_- (text order nu Y . mu U) = ['bad', 'good', 's']
+  other order (mu U . nu Y)    = ['bad', 'good', 's']
+  equality: strict safety possible (theorem) at []
+======================================================================
+Hide-or-Run, team of one, t=0
+  supersolution check at h: min over grid of max_b P m = 1 <= m = 1
+  supersolution check at wet: min over grid of max_b P m = 0 <= m = 0
+  float value iteration (grid, 400 steps): {'h': 0.99821, 'home': 1.0, 'wet': 0.0}
+  |X_-(h) on grid| = 89
+    ('nu-mu', ['h', 'home', 'wet'], ['home', 'wet'], 'h', False, 9.094947017729282e-13)
+  D = ['home', 'wet']
+  W_- (text order nu Y . mu U) = ['home', 'wet']
+  other order (mu U . nu Y)    = ['home', 'wet']
+  equality: strict safety possible (theorem) at ['h']
+======================================================================
+Matching-pennies retry, team of one, t=0
+  supersolution check at s: min over grid of max_b P m = 1 <= m = 1
+  supersolution check at good: min over grid of max_b P m = 0 <= m = 0
+  float value iteration (grid, 400 steps): {'s': 1.0, 'bad': 1.0, 'good': 0.0}
+  |X_-(s) on grid| = 89
+    ('nu-mu', ['bad', 'good', 's'], ['bad', 'good'], 's', True, 0.5)
+  D = ['bad', 'good']
+  W_- (text order nu Y . mu U) = ['bad', 'good', 's']
+  other order (mu U . nu Y)    = ['bad', 'good', 's']
+  equality: strict safety possible (theorem) at []
+======================================================================
+E1 exact-zero leakage
+  supersolution check at s1: min over grid of max_b P m = 2/5 <= m = 2/5
+  supersolution check at s2: min over grid of max_b P m = 2/5 <= m = 2/5
+  supersolution check at good: min over grid of max_b P m = 0 <= m = 0
+  float value iteration (grid, 400 steps): {'s1': 0.4, 's2': 0.39904, 'bad': 1.0, 'good': 0.0}
+  |X_-(s1) on grid| = 1
+  |X_-(s2) on grid| = 7921
+    ('nu-mu', ['bad', 'good', 's1', 's2'], ['bad', 'good'], 's2', False, 8.271806125530277e-25)
+    ('nu-mu', ['bad', 'good', 's1', 's2'], ['bad', 'good'], 's1', True, 0.999)
+    ('nu-mu', ['bad', 'good', 's1', 's2'], ['bad', 'good', 's1'], 's2', False, 8.271806125530277e-25)
+    ('nu-mu', ['bad', 'good', 's1'], ['bad', 'good'], 's1', False, 0.0)
+  D = ['bad', 'good']
+  W_- (text order nu Y . mu U) = ['bad', 'good']
+  other order (mu U . nu Y)    = ['bad', 'good']
+  equality: strict safety possible (theorem) at ['s1', 's2']
+======================================================================
+E2 order of the two iterations (team has no choice)
+  supersolution check at s1: min over grid of max_b P m = 1/2 <= m = 1/2
+  supersolution check at s2: min over grid of max_b P m = 1/2 <= m = 1/2
+  supersolution check at good: min over grid of max_b P m = 0 <= m = 0
+  float value iteration (grid, 400 steps): {'s1': 0.5, 's2': 0.5, 'bad': 1.0, 'good': 0.0}
+  |X_-(s1) on grid| = 1
+  |X_-(s2) on grid| = 1
+    ('nu-mu', ['bad', 'good', 's1', 's2'], ['bad', 'good'], 's2', False, 0.0)
+    ('nu-mu', ['bad', 'good', 's1', 's2'], ['bad', 'good'], 's1', True, 0.5)
+    ('nu-mu', ['bad', 'good', 's1', 's2'], ['bad', 'good', 's1'], 's2', True, 1.0)
+  D = ['bad', 'good']
+  W_- (text order nu Y . mu U) = ['bad', 'good', 's1', 's2']
+  other order (mu U . nu Y)    = ['bad', 'good']
+  equality: strict safety possible (theorem) at []
+======================================================================
+E3a Example 18 gadget on a 2-cycle
+  supersolution check at s1: min over grid of max_b P m = 2/5 <= m = 2/5
+  supersolution check at s2: min over grid of max_b P m = 2/5 <= m = 2/5
+  supersolution check at good: min over grid of max_b P m = 0 <= m = 0
+  float value iteration (grid, 400 steps): {'s1': 0.39809, 's2': 0.39809, 'bad': 1.0, 'good': 0.0}
+  |X_-(s1) on grid| = 7921
+  |X_-(s2) on grid| = 1
+    ('nu-mu', ['bad', 'good', 's1', 's2'], ['bad', 'good'], 's2', False, 0.0)
+    ('nu-mu', ['bad', 'good', 's1', 's2'], ['bad', 'good'], 's1', False, 8.271806125530277e-25)
+  D = ['bad', 'good']
+  W_- (text order nu Y . mu U) = ['bad', 'good']
+  other order (mu U . nu Y)    = ['bad', 'good']
+  equality: strict safety possible (theorem) at ['s1', 's2']
+======================================================================
+E3b same with an exit reply at s2
+  supersolution check at s1: min over grid of max_b P m = 2/5 <= m = 2/5
+  supersolution check at s2: min over grid of max_b P m = 2/5 <= m = 2/5
+  supersolution check at good: min over grid of max_b P m = 0 <= m = 0
+  float value iteration (grid, 400 steps): {'s1': 0.4, 's2': 0.4, 'bad': 1.0, 'good': 0.0}
+  |X_-(s1) on grid| = 7921
+  |X_-(s2) on grid| = 1
+    ('nu-mu', ['bad', 'good', 's1', 's2'], ['bad', 'good'], 's2', True, 1.0)
+    ('nu-mu', ['bad', 'good', 's1', 's2'], ['bad', 'good'], 's1', False, 8.271806125530277e-25)
+    ('nu-mu', ['bad', 'good', 's1', 's2'], ['bad', 'good', 's2'], 's1', True, 1.0)
+  D = ['bad', 'good']
+  W_- (text order nu Y . mu U) = ['bad', 'good', 's1', 's2']
+  other order (mu U . nu Y)    = ['bad', 'good', 's1', 's2']
+  equality: strict safety possible (theorem) at []
+======================================================================
+E4 band that must use an earlier band
+  supersolution check at s1: min over grid of max_b P m = 2/5 <= m = 2/5
+  supersolution check at s2: min over grid of max_b P m = 2/5 <= m = 2/5
+  supersolution check at good: min over grid of max_b P m = 0 <= m = 0
+  float value iteration (grid, 400 steps): {'s1': 0.39952, 's2': 0.39904, 'bad': 1.0, 'good': 0.0}
+  |X_-(s1) on grid| = 7921
+  |X_-(s2) on grid| = 7921
+    ('nu-mu', ['bad', 'good', 's1', 's2'], ['bad', 'good'], 's2', False, 8.271806125530277e-25)
+    ('nu-mu', ['bad', 'good', 's1', 's2'], ['bad', 'good'], 's1', True, 0.5)
+    ('nu-mu', ['bad', 'good', 's1', 's2'], ['bad', 'good', 's1'], 's2', False, 8.271806125530277e-25)
+    ('nu-mu', ['bad', 'good', 's1'], ['bad', 'good'], 's1', False, 0.0)
+  D = ['bad', 'good']
+  W_- (text order nu Y . mu U) = ['bad', 'good']
+  other order (mu U . nu Y)    = ['bad', 'good']
+  equality: strict safety possible (theorem) at ['s1', 's2']

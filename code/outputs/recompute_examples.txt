@@ -1,0 +1,70 @@
+AGREES Ex18 s: value iteration from 0 rises to (at most) 2/5 (after 200 steps 0.398010)
+AGREES Ex18 s: F_-(2/5) = 2/5 (fixed point)
+AGREES Ex18 f: value iteration from 0 rises to (at most) 2/5 (after 200 steps 0.400000)
+AGREES Ex18 f: F_-(2/5) = 2/5 (fixed point)
+AGREES Ex18 s: F_-(v)-v = (v-2/5)^2/(4/5-v) > 0 for v<2/5, so least supersolution m(s)=2/5
+AGREES Ex18 s: closed form of F_-(0)
+AGREES Ex18 f: F_-(0) = 2/5 > v
+AGREES Ex18 s: closed form of F_-(1/7)
+AGREES Ex18 f: F_-(1/7) = 2/5 > v
+AGREES Ex18 s: closed form of F_-(3/10)
+AGREES Ex18 f: F_-(3/10) = 2/5 > v
+AGREES Ex18 s: closed form of F_-(39/100)
+AGREES Ex18 f: F_-(39/100) = 2/5 > v
+INFO Ex18 s reply A: E[m(next)] - m = 0 + 0 p
+INFO Ex18 s reply B: E[m(next)] - m = 0 + -2/5 p
+INFO Ex18 f reply A: E[m(next)] - m = 0 + 0 p
+INFO Ex18 f reply B: E[m(next)] - m = 0 + 0 p
+AGREES Ex18 s: A tight for every p
+AGREES Ex18 s: B tight only at p=0 (E = 2/5 - 2p/5)
+AGREES Ex18 f: B tight for every p
+AGREES Ex18 s: X_- is all of [0,1] (endpoints and interior; affine)
+AGREES Ex18 f: X_- is all of [0,1] (endpoints and interior; affine)
+AGREES Ex18 s: inf over products of best tight progress = 0 (approached as p->0 on the open interval; at p=0 itself B gives 1)
+AGREES Ex18 f: B tight, no leak, progress 1 for every p => uniform d=1
+AGREES Ex18: W_- = ['bad', 'f', 'good']; s not in W_- (strict at equality possible), f in W_- (not possible)
+AGREES Ex18: product of 2^{-n-1} and 2^{-n-1} is 4^{-n-1}
+AGREES Ex18: every 'A until n then B' (n<80) gives bad < 2/5; sup -> 2/5 (no uniform margin)
+AGREES Ex18: survival under always-A stays above 2/3 (prod(1-4^{-k}) >= 1-1/3), so bad <= 4/15 < 2/5
+AGREES Ex18: stationary p=0 at s: A retries forever (bad 0), B bad 2/5 -> weak safety >= 3/5 holds at s
+AGREES Ex18: stationary p=0 at f: weak safety >= 3/5 holds at f
+AGREES Ex18: periodic [Fraction(1, 3), Fraction(0, 1)]: B at a zero round gives exactly 2/5
+AGREES Ex18: periodic [Fraction(1, 5), Fraction(1, 7)]: survival -> 0, always-A bad -> 2/5
+AGREES Ex19: value iteration at e from 0 increases towards 3/4 (after 4000 steps 0.749813)
+AGREES Ex19: F_+(3/4) = 3/4 at e
+AGREES Ex19: F_+(v)-v = (v-3/4)^2/(3/2-v) at e, so the least fixed point is r(e)=3/4
+AGREES Ex19: closed form of F_+ at e for w_e=0
+AGREES Ex19: closed form of F_+ at e for w_e=1/2
+AGREES Ex19: closed form of F_+ at e for w_e=7/10
+AGREES Ex19: r(s) = min(1/2, r(e)) = 1/2
+AGREES Ex19: Delay at the true value is 3/4 for every p (tight everywhere)
+AGREES Ex19: X_+(e) = {p=0} only (Guard gives 3(1-p)/4)
+AGREES Ex19: at p=0 Delay is tight and Wait/Delay retries at e with probability 1: no positive rank progress, e in no ranked core
+AGREES Ex19: the exit from s to e is slack by 1/4 (not tight)
+AGREES Ex19: ranked core {success, failure, s}: the only tight reply at s goes to D with probability 1
+AGREES Ex19: stationary Try 1/4: worst reach at e = 9/16 (Guard); Delay is worse for the opponent
+AGREES Ex19: so worst reach at s = min(1/2, 9/16) = 1/2 = r(s): attained
+AGREES Ex19: attainment at s holds exactly for stationary Try p in (0, 1/3]
+AGREES Ex19: e unattained against schedule [Fraction(0, 1), Fraction(0, 1), Fraction(1, 9)]: reach 2/3 < 3/4
+AGREES Ex19: e unattained against schedule [Fraction(1, 1000000)]: reach 2999997/4000000 < 3/4
+AGREES Ex19: always Wait satisfies frozen equalities at (u_e,u_s)=(3/4,1/2): Guard 3/4, Delay=u_e
+AGREES Ex19: actual worst reach under always Wait: Delay forever retries -> 0 at e; at s move to e -> 0
+AGREES demo pinched: F_-(w)(0) = F_+(w)(0) = 1/2 at w=(1/2,1,0)
+AGREES demo pinched: safety F_-(0) > 0
+AGREES demo pinched: reach F_+(0) > 0
+AGREES demo pinched: safety F_-(1/4) > 1/4
+AGREES demo pinched: reach F_+(1/4) > 1/4
+AGREES demo pinched: safety F_-(49/100) > 49/100
+AGREES demo pinched: reach F_+(49/100) > 49/100
+AGREES demo pinched: for small p>0 only b1 tight with progress p -> no uniform d, safety Pre false
+AGREES demo pinched: reach Pre = False (X_+ sample = [Fraction(0, 1)])
+AGREES demo control: F_-(w)(0) = F_+(w)(0) = 1/2 at w=(1/2,1,0)
+AGREES demo control: safety F_-(0) > 0
+AGREES demo control: reach F_+(0) > 0
+AGREES demo control: safety F_-(1/4) > 1/4
+AGREES demo control: reach F_+(1/4) > 1/4
+AGREES demo control: safety F_-(49/100) > 49/100
+AGREES demo control: reach F_+(49/100) > 49/100
+AGREES demo control: reply b2 tight for every p with progress 1 -> safety Pre true
+AGREES demo control: reach Pre = True (X_+ sample = [Fraction(0, 1), Fraction(1, 2), Fraction(1, 1)])
+ALL 65 CHECKS AGREE

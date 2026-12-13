@@ -1,0 +1,4 @@
+PASS strict safety >3/5 at s: m=2/5, pointwise yes, infinite public memory
+PASS strict safety >3/5 at f: m=2/5, no; weak >=3/5 yes at both
+PASS exact real-p rank test: W = {bad, f, good}
+Finite-prefix/controller regressions + analytic limit proofs; not general QE

@@ -1,0 +1,2 @@
+PASS: r(e)=3/4 unattained; r(s)=1/2 attained with stationary Try 1/4
+PASS: rank accepts slack exit at s, rejects a fake Wait fixed point

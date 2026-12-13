@@ -1,0 +1,5 @@
+PASS exact literal gated matrices, product activation and m=2/5 identities
+PASS D: active feature equations feasible at p=q=1/2; strict safety >3/5
+PASS D': product equations infeasible; max absolute residual >1/20; strict safety fails
+PASS D' contrast: conditional shared (00,11) lottery satisfies same constraints
+Analytic gate proof for infinite play; exact worked fixtures, not general ETR solver

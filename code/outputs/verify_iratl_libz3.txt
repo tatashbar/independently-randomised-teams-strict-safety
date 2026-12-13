@@ -1,0 +1,19 @@
+pinched safety least value: sat
+pinched safety predecessor (supplied value): unsat
+pinched safety predecessor (symbolic value): unsat
+pinched reach least value: sat
+pinched reach predecessor (supplied value): unsat
+pinched reach predecessor (symbolic value): unsat
+pinched stationary reach >= 1/2: unsat
+pinched stationary safety >= 1/2: sat
+pinched stationary safety > 1/2: unsat
+control safety least value: sat
+control safety predecessor (supplied value): sat
+control safety predecessor (symbolic value): sat
+control reach least value: sat
+control reach predecessor (supplied value): sat
+control reach predecessor (symbolic value): sat
+control stationary reach >= 1/2: sat
+control stationary safety >= 1/2: sat
+control stationary safety > 1/2: unsat
+PASS: 18 exact solver checks

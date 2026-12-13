@@ -1,0 +1,2 @@
+PASS: exact affine checker probabilities and signed-register schedule
+This finite fixture does not implement a general ETR oracle.

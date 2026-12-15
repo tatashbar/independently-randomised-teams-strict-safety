@@ -103,10 +103,9 @@ The modeling work in this paper was carried out by the author with the use of tw
 and Claude Fable 5.2 (Anthropic), inside his own AI modeling tool, Economic Modeling Studio ("The Studio"),
 https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance; the
 rank tests, the complexity results, the examples and the first version of the text and programs were obtained mainly
-with Astra 6.2; Claude Fable 5.2 carried out the independent checks of the proofs, reran the programs, searched for
-earlier work and made the corrections that came out of the checks. After the release text was written, three further
-AI-assisted readings checked it part by part, and their corrections are included. See the section of that name in
-the text. The
+with Astra 6.2; Claude Fable 5.2 checked the proofs, the programs and the credits to earlier work, and made the
+corrections that came out of the checks. Before release the text was checked again, part by part, and those
+corrections are included. See the section of that name in the text. The
 author is responsible for the content and for any errors.
 
 The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive

@@ -105,7 +105,7 @@ https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direct
 rank tests, the complexity results, the examples and the first version of the text and programs were obtained mainly
 with Astra 6.2; Claude Fable 5.2 checked the proofs, the programs and the credits to earlier work, and made the
 corrections that came out of the checks. Before release the text was checked again, part by part, and those
-corrections are included. See the section of that name in the text. The
+corrections are included. See the section of that name in the text. The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable 5.2, which checked the arguments separately and corrected them where needed. The
 author is responsible for the content and for any errors.
 
 The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive
